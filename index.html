@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Météo en Temps Réel</title>
+ <link rel="stylesheet" href="style.css">
+</head>
+<body class="">
+  <div class="container day-theme" >
+   
+
+    <div class="search-box">
+      <input type="text" id="cityInput" placeholder="Rechercher une ville..." />
+      <button class="butt"  id="searchBtn" onclick="fetchWeather()">Rechercher</button>
+    </div>
+    <div id="date"  class="date"></div>
+
+    <div id="weather" class="weather-info"></div>
+     <button class="theme-toggle" onclick="ChangerTheme()">changer le theme (Mode Nuit)</button>
+     <img  class="immg"  src="sun.png" alt="">
+  </div>
+
+  <script src="script.js">
+  </script>
+</body>
+</html>
